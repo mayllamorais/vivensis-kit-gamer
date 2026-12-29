@@ -1,0 +1,281 @@
+[
+  {
+    "title": "2048",
+    "url": "backup/game/2048.nes",
+    "banner": "banners/2048.png",
+    "tags": [],
+    "sha1sum": "d21fb713c72727bbf4115fe9eb7b22f08ccafb71",
+    "md5sum": "e30eb0a4e55948799467f04411215e98",
+    "sha256sum": "4eca68a6294bdd39abf1afefeaff8ec235b4a06dd918c52fe8f913198ef7584f"
+  },
+  {
+    "title": "Alter Ego",
+    "url": "backup/game/AlterEgo.nes",
+    "banner": "banners/AlterEgo.png",
+    "tags": [],
+    "sha1sum": "d92d14ae576365eee1b3afda9e7b03230a0b4032",
+    "md5sum": "1f21f648af663fbd3c864b7283d994c7",
+    "sha256sum": "f96c68d233a62b0bc1bc51fb96a6a82f34b04ecd805e8597a6043a8a102a865c"
+  },
+  {
+    "title": "Assimilate",
+    "url": "backup/game/Assimilate.nes",
+    "banner": "banners/Assimilate.png",
+    "tags": [],
+    "sha1sum": "fdf8d5deb8c1dd6a4c3cb92fa6744e423dad53fc",
+    "md5sum": "8fde56dfa8bed4c5e3200ed8bccda9a6",
+    "sha256sum": "891d331b06a1c3e14cadce7b621151d7c947e0be36dff150fdeb568faf8956a3"
+  },
+  {
+    "title": "Babel Blox",
+    "url": "backup/game/BabelBlox.nes",
+    "banner": "banners/BabelBlox.png",
+    "tags": [],
+    "sha1sum": "6c73b29eaf8489075a873fa08f22f6ca19359765",
+    "md5sum": "4fc178395a90b93fb92aec658a6212bb",
+    "sha256sum": "78234282c9220afdc873cfadf8daea043945aff1e431012d6b9bd5b1dab43975"
+  },
+  {
+    "title": "Blade Buster",
+    "url": "backup/game/BladeBuster.nes",
+    "banner": "banners/BladeBuster.png",
+    "tags": [],
+    "sha1sum": "c0efcae958775a45c0c1025125be81374f4a53b4",
+    "md5sum": "54fca8a856f3b9e7a9d044207e4b9915",
+    "sha256sum": "0195973f2a9783a3642325b30fdbb3bf9da4e70554fb56c2ceb6cb38ccc9930a"
+  },
+  {
+    "title": "blaster",
+    "url": "backup/game/blaster.nes",
+    "banner": "banners/blaster.png",
+    "tags": [],
+    "sha1sum": "7eda9e300ca9b7949a596c96e1557e15bf04255b",
+    "md5sum": "7474abee64e030195f72caf528504da0",
+    "sha256sum": "ae7bc6a44c58ca4895de10a9838cebc58db7de9bcac8060cd4542bf7a4f878bf"
+  },
+  {
+    "title": "Bomb Sweeper",
+    "url": "backup/game/BombSweeper.nes",
+    "banner": "banners/BombSweeper.png",
+    "tags": [],
+    "sha1sum": "8da7f7cdb106a9595b82f11b2841eec656f81093",
+    "md5sum": "176b18a259ad4529e6057d3f0cb88759",
+    "sha256sum": "211bb7710e136be04e8acd391af9a29c3720053e2744729f6b9b2d758b876972"
+  },
+  {
+    "title": "Boxboy",
+    "url": "backup/game/BOXBOY.NES",
+    "banner": "banners/BOXBOY.png",
+    "tags": [],
+    "sha1sum": "f67d5cc5467970b619d20bf3dec78aa484aa72c9",
+    "md5sum": "fa5b1b2b53de39d7eefdcb598d52c6a6",
+    "sha256sum": "6c70d0e2a4f62c0d12ed9ee5fa930dfdf1ad6bfd9d1a4d61a99511cf01a6ca00"
+  },
+  {
+    "title": "Chase",
+    "url": "backup/game/Chase.nes",
+    "banner": "banners/Chase.png",
+    "tags": [],
+    "sha1sum": "7680e6a99eaf08b904a6743e95830f40e91c4bca",
+    "md5sum": "85b938aa707c36d02e8e8473f42f8451",
+    "sha256sum": "5cbb0bdce5175dbfcdf307854424a8c36c3f873b79719bf2395fcf2cd0c2064a"
+  },
+  {
+    "title": "Cheril The Goddess",
+    "url": "backup/game/CherilTheGoddess.nes",
+    "banner": "banners/CherilTheGoddess.png",
+    "tags": [],
+    "sha1sum": "64ce7f93ee4af8cb34cda0df6ac83d071128eef9",
+    "md5sum": "ab7e44ff4ee120dabe42e9a9afe3322f",
+    "sha256sum": "c23afa0c6c9a3f1ef00426eaca2b3af4cecec83c9460e1eb4e282ea948e24c32"
+  },
+  {
+    "title": "cyo",
+    "url": "backup/game/cyo.nes",
+    "banner": "banners/cyo.png",
+    "tags": [],
+    "sha1sum": "b6dbe7d39933c506b1c7dc386dbb51845a471c8c",
+    "md5sum": "c1b660cd1519aa19621b5f9bb5b1e79f",
+    "sha256sum": "9fc2dbe88fa7bfb052c2716f8f4842ff029da4fc47ca01f55def05a039471942"
+  },
+  {
+    "title": "Dpadhero",
+    "url": "backup/game/DPADHERO.nes",
+    "banner": "banners/DPADHERO.png",
+    "tags": [],
+    "sha1sum": "9ccc3b3df7949a86058771ae7d7fdbed0b219565",
+    "md5sum": "6e60832af3c6826c51f1d5517966f74f",
+    "sha256sum": "928d255798faeb7447a38bd9f7b83bea3f6a84908984caad2d3b51ffcef7a65a"
+  },
+  {
+    "title": "Driar",
+    "url": "backup/game/Driar.nes",
+    "banner": "banners/Driar.png",
+    "tags": [],
+    "sha1sum": "882a3686982874112af0d20875e3f7e9496a7392",
+    "md5sum": "1276bd89a20f343ac230370acdd8d8a0",
+    "sha256sum": "b45b0e075ac21eb11cff7c0607a23eaf586a318e4d944aaf7af3e1b0d7cbfea1"
+  },
+  {
+    "title": "dushlan",
+    "url": "backup/game/dushlan.nes",
+    "banner": "banners/dushlan.png",
+    "tags": [],
+    "sha1sum": "0d9d9fbf29305445710d2a8f583c39b3785aa517",
+    "md5sum": "562731c16429c8948fe4b40072db1903",
+    "sha256sum": "2ca0c7bc24f78c174de9ca2fd26b02bbddbe9959a05d7a0a2894e0f99da9126f"
+  },
+  {
+    "title": "falling",
+    "url": "backup/game/falling.nes",
+    "banner": "banners/falling.png",
+    "tags": [],
+    "sha1sum": "b34bbe774d7ed184fe97cdfc18642cb9ba71daff",
+    "md5sum": "150c8567ce53f1a677b17c6896c9b6fc",
+    "sha256sum": "f597c76ef431eb1c2d79ffa6e1827f1d46006404398bfa0484d9d8f72c67e943"
+  },
+  {
+    "title": "Indivisible",
+    "url": "backup/game/Indivisible.nes",
+    "banner": "banners/Indivisible.png",
+    "tags": [],
+    "sha1sum": "d13c7b57f93bf4a677cc35285008317810e50867",
+    "md5sum": "7ad6bad8f005b70dcf5b7cd2febbdc28",
+    "sha256sum": "904831dffab808eecb78b597675ff6f868978f385fbb52c1447ca04c9f9ad0df"
+  },
+  {
+    "title": "Jet Paco",
+    "url": "backup/game/JetPaco.nes",
+    "banner": "banners/JetPaco.png",
+    "tags": [],
+    "sha1sum": "06d61ee153db2ed001505437cd7787cf6646e91e",
+    "md5sum": "543788a352dec60850bc2d8506f6812d",
+    "sha256sum": "45838d03dd83372d70b3636852e9eb0547a9493c7bbad7b5daf4eaa055a35b93"
+  },
+  {
+    "title": "Lan Master",
+    "url": "backup/game/LanMaster.nes",
+    "banner": "banners/LanMaster.png",
+    "tags": [],
+    "sha1sum": "6a0005e1bfd16f99cc79766e543dc624248d6cf8",
+    "md5sum": "05dc664b4ae5e4d69b293be63f3f9470",
+    "sha256sum": "3c432d311cf838305db2f156db7ce98a91daafd485e6ff623b17ced974dedfda"
+  },
+  {
+    "title": "Lawn Mower",
+    "url": "backup/game/LawnMower.nes",
+    "banner": "banners/LawnMower.png",
+    "tags": [],
+    "sha1sum": "486eede1bb748d95efc8a2a3d46ef1a530100559",
+    "md5sum": "c1db31a2aa8a12432705fc8bd3c1156a",
+    "sha256sum": "942f36376246dbdff99a0b94aad930b2cccf1f534e5390468ac9c0d50752d7dd"
+  },
+  {
+    "title": "Mad Wizard",
+    "url": "backup/game/MadWizard.nes",
+    "banner": "banners/MadWizard.png",
+    "tags": [],
+    "sha1sum": "8731be5e8be1c51d06aeb19a17574ec6baaf30bf",
+    "md5sum": "7ef2b43ee434ad292cde11b07a998994",
+    "sha256sum": "a3cc500b52a5aaad3881ca70052d62728584569467573ee12bd38e5ba81349bf"
+  },
+  {
+    "title": "mazegame",
+    "url": "backup/game/mazegame.nes",
+    "banner": "banners/mazegame.png",
+    "tags": [],
+    "sha1sum": "b7ad75c7c1c1a89c877392d47e230087c6aec78d",
+    "md5sum": "b01461175e1435a74bc36f29da3a91a6",
+    "sha256sum": "dd5210636b03f27b72f205f1be819c0e6d1a18073650961e006705b9f68000af"
+  },
+  {
+    "title": "Micro Knight",
+    "url": "backup/game/MicroKnight.nes",
+    "banner": "banners/MicroKnight.png",
+    "tags": [],
+    "sha1sum": "77439908852ea38d8b6561d391bbb104d1d72781",
+    "md5sum": "d09a18e8eae740cab42552dd8e99654f",
+    "sha256sum": "8900b0279e3a05f4fa569c9329d428b1c82f5f325995b14e4d1f914b40670940"
+  },
+  {
+    "title": "Micro Knight 4",
+    "url": "backup/game/MicroKnight4.nes",
+    "banner": "banners/MicroKnight4.png",
+    "tags": [],
+    "sha1sum": "2e78459a4604e67a5e62273ebcb8619558d7c456",
+    "md5sum": "eb5556db5abc97578bacb34923151cff",
+    "sha256sum": "6f61edfb5825ce1284cbb4cd91bc478c7a79ff40a01f9b71e56879e376e80f0a"
+  },
+  {
+    "title": "Mine Shaft",
+    "url": "backup/game/MineShaft.nes",
+    "banner": "banners/MineShaft.png",
+    "tags": [],
+    "sha1sum": "69c1c7849aefdf93c84d403f2297b7641d24c7fb",
+    "md5sum": "c0633d4f9f246604d4a62a00321fb58a",
+    "sha256sum": "dc0e283309972c83982100391761a805f6652545cb0273adedc3167c5a717541"
+  },
+  {
+    "title": "Nesnake 2",
+    "url": "backup/game/Nesnake2.nes",
+    "banner": "banners/Nesnake2.png",
+    "tags": [],
+    "sha1sum": "825e7447c98384e1d6584d1112e39bc39cc43d74",
+    "md5sum": "9b54bbb59a1f644c182b8c46b660f3b0",
+    "sha256sum": "27214ee1feb259f73357c780ecd0fe8a3e48852a4911ae0ac21179d9017845b1"
+  },
+  {
+    "title": "pong",
+    "url": "backup/game/pong.nes",
+    "banner": "banners/pong.png",
+    "tags": [],
+    "sha1sum": "37766a6ec10698b7f94495e185ff4fda198a2e99",
+    "md5sum": "e3f26de801c5c5e91665075199203845",
+    "sha256sum": "e8816f13708ac32f1fc5994b7e3a093619c17e0c864e351ab9a2942ada97830d"
+  },
+  {
+    "title": "Sokoban",
+    "url": "backup/game/SOKOBAN.NES",
+    "banner": "banners/SOKOBAN.png",
+    "tags": [],
+    "sha1sum": "e1efef97526deb6d2ef0e7dbfcfab80a477114a2",
+    "md5sum": "db9e00b0f9e015eb726020aefe031013",
+    "sha256sum": "269723ba210d557ff43b7e96684ebd756b25a26a4402796bd240231452829edc"
+  },
+  {
+    "title": "Solar Wars 2001",
+    "url": "backup/game/SolarWars2001.NES",
+    "banner": "banners/SolarWars2001.png",
+    "tags": [],
+    "sha1sum": "c05e8c0f26044ee2ed8873b9939f1a97e71fc29f",
+    "md5sum": "6bcd3b7e0b6cc5a3b138ad3fb31e7621",
+    "sha256sum": "447503b850a89c4fb894f5482c4eba7989fcabb9eee9edb87e85bdee87587f68"
+  },
+  {
+    "title": "Sting",
+    "url": "backup/game/Sting.nes",
+    "banner": "banners/Sting.png",
+    "tags": [],
+    "sha1sum": "a6f56e46f09d87d41f48d615bc35e95a702d451a",
+    "md5sum": "c68fcfb486e531e2efb0f348fb100920",
+    "sha256sum": "10666f828bbd6259cc68f91dda0d3fbbba169c2a0a79cea2e7e022d15958fc9e"
+  },
+  {
+    "title": "Super Painter",
+    "url": "backup/game/SuperPainter.nes",
+    "banner": "banners/SuperPainter.png",
+    "tags": [],
+    "sha1sum": "2c6cf372707d3fe5234c05e2d2de539ce2ac47d8",
+    "md5sum": "27287e3077bb5415fde3ad163e185127",
+    "sha256sum": "1c16f8f521e720eff8d8fa59b7a344b14ae3d2ca03be984deefa559979a66d7e"
+  },
+  {
+    "title": "Zombie Cavalera",
+    "url": "backup/game/Zombie Cavalera.nes",
+    "banner": "banners/Zombie Cavalera.png",
+    "tags": [],
+    "sha1sum": "414445bc65cff2ee97f8cd5f1c8ac26d6855d517",
+    "md5sum": "fd41303282755c98ab9900eada65c934",
+    "sha256sum": "b45ce4cdbf4318ff75d86b4bf30c544498568a7102d29d18d770fe1ba35617ac"
+  }
+]
