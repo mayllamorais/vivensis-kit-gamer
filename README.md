@@ -1,4 +1,4 @@
-# Vivensis Kit Gamer
+# Vivensis Kit VX Gamer
 
 Backup of the Vivensis VX10 Retro flash drive contents.
 
